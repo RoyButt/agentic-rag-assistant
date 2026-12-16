@@ -1,5 +1,7 @@
 # Agentic RAG Assistant
 
+[![tests](https://github.com/RoyButt/agentic-rag-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/RoyButt/agentic-rag-assistant/actions/workflows/tests.yml)
+
 Ask questions about a folder of documents and get short answers with **citations to the exact passage**.
 Unlike basic RAG (retrieve once, then answer), Claude runs the retrieval itself: it decides what to search for, searches again for each part of a multi-part question, opens neighbouring sections when a passage is cut off, and says so when the documents don't contain the answer.
 
